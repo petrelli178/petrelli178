@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou Pedro Rangel 👋
 
-<!--
-**petrelli178/petrelli178** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas com interesse em automação, dados e desenvolvimento.
 
-Here are some ideas to get you started:
+## Tecnologias e conhecimentos
+- Python
+- Pandas
+- Jupyter Notebook
+- SQL e Banco de Dados
+- Git e GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiência prática
+Já desenvolvi automações com Python e Pandas para otimizar processos em ambiente corporativo.
+
+## Projetos e estudos
+- Projetos acadêmicos de ADS
+- Estudos em banco de dados e SQL
+- Repositórios de aprendizado e prática
+
+## Objetivo
+Buscando oportunidade de estágio em:
+- Dados / BI
+- Automação
+- QA
+- Desenvolvimento
+
+📫 LinkedIn:
+www.linkedin.com/in/pedrorangelads
